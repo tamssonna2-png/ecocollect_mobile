@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vert principal EcoCollecte -->
+    <color name="eco_green">#1B8A3A</color>
+    <color name="eco_green_dark">#0F5E27</color>
+    <color name="eco_green_light">#E6F4EA</color>
+    <color name="eco_green_accent">#34C759</color>
+
+    <!-- Rouge accent / urgence -->
+    <color name="eco_red">#D32F2F</color>
+    <color name="eco_red_dark">#9A0007</color>
+    <color name="eco_red_light">#FDECEA</color>
+
+    <!-- Neutres -->
+    <color name="eco_bg">#F7F9F7</color>
+    <color name="eco_surface">#FFFFFF</color>
+    <color name="eco_text_primary">#1A1C1A</color>
+    <color name="eco_text_secondary">#5F6B5F</color>
+    <color name="eco_divider">#E2E8E2</color>
+    <color name="eco_disabled">#B8C2B8</color>
+</resources>

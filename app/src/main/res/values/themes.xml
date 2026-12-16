@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EcoCollecte" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/eco_green</item>
+        <item name="colorPrimaryDark">@color/eco_green_dark</item>
+        <item name="colorOnPrimary">@color/eco_surface</item>
+        <item name="colorSecondary">@color/eco_red</item>
+        <item name="colorOnSecondary">@color/eco_surface</item>
+        <item name="android:colorBackground">@color/eco_bg</item>
+        <item name="colorSurface">@color/eco_surface</item>
+        <item name="colorOnSurface">@color/eco_text_primary</item>
+        <item name="android:statusBarColor">@color/eco_green_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
